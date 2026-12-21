@@ -1,4 +1,4 @@
-# SMS Spam Detection: Text Preprocessing & Representation
+# 🛡️ SpamShield: SMS Spam Detection with NLP
 
 NLP mini project comparing text preprocessing and representation techniques
 (**Bag of Words, TF-IDF** and more) for classifying SMS messages as **spam** or **ham** (legitimate).
